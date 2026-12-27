@@ -1,4 +1,3 @@
-[![Under Renovations](https://placehold.co/800x200/FFCC00/000000/svg?text=UNDER+RENOVATIONS\n+Working+to+make+this+better+:\)&font=Montserrat)](https://github.com/koyfc)
 ## Hi there 👋 I'm KoyFC
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Computer+Engineering+Student;Videogame+Design+and+Development)](https://git.io/typing-svg)
@@ -6,6 +5,10 @@
 
 I'm a **Computer Engineering** and **Video Game Design & Development** student. I like building responsive and optimized programs, as well as developing videogames that feel engaging and rewarding to the player.
 
+Feel free to explore my projects and contact me!
+
+<!--
+[![Under Renovations](https://placehold.co/800x200/FFCC00/000000/svg?text=UNDER+RENOVATIONS\n+Working+to+make+this+better+:\)&font=Montserrat)](https://github.com/koyfc)
 ## Currently learning:
 - Game development: **Unity Enginge** & **Godot**
 - Project organization and code optimization
@@ -19,10 +22,6 @@ I'm a **Computer Engineering** and **Video Game Design & Development** student. 
 ## Software Development Experience
 - [FAT FileSystem Simulation](https://github.com/KoyFC/FAT-FileSystem-Simulation): A Java program that simulates the FAT filesystem, using a number-based input to select an action.
 
-
-Feel free to explore my projects and contact me!
-
-<!--
 **KoyFC/KoyFC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
